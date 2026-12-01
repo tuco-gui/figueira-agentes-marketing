@@ -1,0 +1,12 @@
+# Briefing
+- Empresa:
+- Nicho:
+- Público e dores:
+- Oferta:
+- Objetivo:
+- Concorrentes:
+- Identidade e tom:
+- Provas autorizadas:
+- Canais:
+- Restrições e orçamento:
+- Responsável pela aprovação:
